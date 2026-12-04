@@ -78,6 +78,7 @@ def collect(home=HOME):
              '.config/wezterm/wezterm.lua', '.config/zorin-mimeapps.list']
     roots += [str(p.relative_to(home)) for pattern in (
         '.local/share/gnome-shell/extensions/zorin11*',
+        '.local/share/gnome-shell/extensions/focus-hue@shawn.local',  # Rotating Focus Accent
         '.local/share/nautilus-python/extensions/zorin11_copy_path.py',
         '.local/share/applications/zorin11*.desktop',
         '.config/autostart/zorin11*.desktop',
